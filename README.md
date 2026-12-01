@@ -36,6 +36,14 @@ Big thanks to discord users xyglotop and generikv for these images
 
 ---
 
+## 🧩 Exploded View (Sphinx tLW)
+
+Monolith version shown with Tricorn, Sherpa Mini and Beacon RevH.
+
+<img src="Images/sphinx_tLW_tricorn_monolith_exploded.png" alt="Sphinx tLW Monolith exploded view with Sherpa Mini, Sherpa bracket, extruder mount, main body, Monolith clamps, mid support, rear duct, Tricorn and Beacon RevH" width="700">
+
+---
+
 ## 📈 Input Shaper Results
 
 | X IS Graph | Y IS Graph |
