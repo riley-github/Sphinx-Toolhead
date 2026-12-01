@@ -88,6 +88,12 @@ All files are STEP (AP242), exported from Onshape in millimetre-scale metric uni
 
 ## 📸 Pictures
 
+### Exploded View (Monolith)
+
+Shown with Chube Compact, Sherpa Mini and Beacon RevH.
+
+<img src="Images/cnSphinx_monolith_exploded.png" alt="cnSphinx Monolith exploded view with Sherpa Mini, extruder plate, SLM center and belt clips, hotend plate, M3x30 standoffs, Chube Compact, CPAP duct and Beacon RevH" width="700">
+
 ### CAD
 
 | Isometric | Front |
