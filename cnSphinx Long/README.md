@@ -80,7 +80,7 @@ Using a Chube Compact or Tricorn Short? See [cnSphinx](../cnSphinx/README.md).
 
 ## 🔩 Hardware
 
-- **2 × M3×30 standoffs (through hole)** — required
+- **2 × M3×30 standoffs (threaded)** — required
 - **1 × 2510 fan** — required, hotend cooling
 - **4 × M3 heat-set inserts** — 2 for the duct mount, 2 for the probe
 - **CPAP hose, 19 mm ID** — the duct inlet is 18 mm OD with a 19 mm lip
