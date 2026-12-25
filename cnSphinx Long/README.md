@@ -39,6 +39,14 @@ The outside is new, but the inside isn't: **the air channels follow the same des
 
 ---
 
+## ⚖️ Center of Mass
+
+The center of mass sits right on the X rail, centered side to side and top to bottom to within 0.03 mm in CAD. The black and white marker shows its position. CAD mass is **309 g** with Tricorn and Sherpa Mini, not including the rail carriage, probe or wiring.
+
+<img src="Images/cnSphinx_long_com.png" alt="cnSphinx Long mass properties in Onshape, with the center of mass marker on the X rail" width="400">
+
+---
+
 ## 💨 Simulated Performance
 
 Tricorn duct, WS9290 blower at full speed:
