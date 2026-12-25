@@ -57,7 +57,7 @@ Both use FDM printed cpap ducts. Ducts for both supported hotends are in `common
 
 ## 🔩 Hardware
 
-- **2 × M3×30 standoffs (through hole)** — required
+- **2 × M3×30 standoffs (threaded)** — required
 
 ---
 
