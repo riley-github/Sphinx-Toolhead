@@ -64,6 +64,7 @@ SLM center, Tricorn and Sherpa Mini on an MGN12H Z2 rail:
 - Goliath
 - CHC XL
 - RapidoX
+- Rapido 2 UHF
 
 **Extruders**
 - Sherpa Mini
