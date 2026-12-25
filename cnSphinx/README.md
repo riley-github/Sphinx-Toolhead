@@ -8,9 +8,19 @@ A CNC-plate variant of the Sphinx toolhead. For long hotends (Tricorn, Goliath, 
 
 ## 📸 Prototype Build
 
+### FDM Center
+
 | Front | Side |
 |:-----------:|:----------:|
 | <img src="Images/cnSphinx_build_front.jpg" alt="cnSphinx prototype front view with Sherpa extruder, CNC plates and FDM center housing" width="300"> | <img src="Images/cnSphinx_build_side.jpg" alt="cnSphinx prototype side view showing plate stack, M3x30 standoff and CPAP duct" width="300"> |
+
+### SLM Center
+
+Shown with Tricorn Short and Sherpa Mini.
+
+| Front | Side | On the scale (326 g) |
+|:-----------:|:----------:|:----------:|
+| <img src="Images/cnSphinx_slm_build_front.jpg" alt="cnSphinx SLM build front view with Tricorn Short, Sherpa Mini, CNC plates and SLM center" width="260"> | <img src="Images/cnSphinx_slm_build_side.jpg" alt="cnSphinx SLM build side view showing plate stack, standoff and CPAP duct" width="260"> | <img src="Images/cnSphinx_slm_build_scale.jpg" alt="cnSphinx SLM build with belt clips on a scale reading 326 g" width="260"> |
 
 ☕ Want to help support my prototyping and development work? Sphinx has been shaped by testers and feedback from the community. If you'd like to chip in, tips on [Ko-fi](https://ko-fi.com/rileyrandall) help me keep iterating and adding hardware compatibility. Never expected, always appreciated.
 
