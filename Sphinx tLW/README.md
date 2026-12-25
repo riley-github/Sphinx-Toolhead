@@ -55,7 +55,8 @@ Monolith version shown with Tricorn, Sherpa Mini and Beacon RevH.
 - CHC XL
 - RapidoX
 - Rapido UHF
-- Dragon UHF
+- Dragon Ace MZE
+- Dragon Ace Volcano
 
 **Extruders:**  
 - Sherpa Mini  
