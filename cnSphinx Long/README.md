@@ -12,9 +12,9 @@ The long hotend version of [cnSphinx](../cnSphinx/README.md). Same CNC plates an
 
 Monolith version shown with Tricorn, Sherpa Mini and Beacon RevH.
 
-| Isometric | Front |
-|:-----------:|:----------:|
-| <img src="Images/cnSphinx_long_cad_iso.png" alt="cnSphinx Long CAD isometric view with Tricorn, Sherpa Mini, SLM center and CPAP duct" width="300"> | <img src="Images/cnSphinx_long_cad_front.png" alt="cnSphinx Long CAD front view" width="300"> |
+| Isometric | Front | Side |
+|:-----------:|:----------:|:----------:|
+| <img src="Images/cnSphinx_long_cad_iso.png" alt="cnSphinx Long CAD isometric view with Tricorn, Sherpa Mini, SLM center and CPAP duct" width="260"> | <img src="Images/cnSphinx_long_cad_front.png" alt="cnSphinx Long CAD front view" width="260"> | <img src="Images/cnSphinx_long_cad_side.png" alt="cnSphinx Long CAD side view" width="260"> |
 
 ☕ Want to help support my prototyping and development work? Tips on [Ko-fi](https://ko-fi.com/rileyrandall) help me keep iterating and adding hardware compatibility. Never expected, always appreciated.
 
