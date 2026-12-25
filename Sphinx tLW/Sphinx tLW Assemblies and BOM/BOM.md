@@ -4,7 +4,7 @@ Fasteners and inserts for Sphinx tLW. The **common hardware** is the same for th
 
 **Button head (BHCS)** screws are needed to for the extruder mount otherwise the type of m3 isn't critical. 
 
-[← Back to README](../README.md)
+[← Back to Sphinx tLW](../README.md)
 
 ---
 

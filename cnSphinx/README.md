@@ -1,6 +1,6 @@
-# cnSphinx
+# cnSphinx Short
 
-A CNC-plate variant of the Sphinx toolhead. For long hotends (Tricorn, Goliath, CHC XL, RapidoX), see [cnSphinx Long](../cnSphinx%20Long/README.md).
+A CNC-plate variant of the Sphinx toolhead for short hotends. For long hotends (Tricorn, Goliath, CHC XL, RapidoX), see [cnSphinx Long](../cnSphinx%20Long/README.md).
 
 > ⚠️ **Work in progress.** cnSphinx is under active development and has not been finalised. Geometry, hardware compatibility and fitment are all subject to change, and the files here may be revised or replaced without notice. Print, cut or machine at your own risk, and check back for updates before committing to a batch.
 
@@ -116,4 +116,4 @@ Shown with Chube Compact, Sherpa Mini and Beacon RevH.
 
 ---
 
-See the [main README](../README.md) for the wider Sphinx project, print settings and supported hardware.
+See the [main README](../README.md) to compare Sphinx versions.

@@ -58,4 +58,4 @@ Any filled ABS or better is recommended.
 
 ---
 
-See the [main README](../README.md) for supported hardware, cooling notes, and input shaper results.
+See the [Sphinx tLW README](../README.md) for supported hardware, cooling notes, and input shaper results.

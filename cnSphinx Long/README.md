@@ -1,8 +1,8 @@
 # cnSphinx Long
 
-The long hotend version of [cnSphinx](../cnSphinx/README.md). Same CNC plates and same center housings, with new CPAP ducts for long, high-flow hotends.
+The long hotend version of [cnSphinx Short](../cnSphinx/README.md). Same CNC plates and same center housings, with new CPAP ducts for long, high-flow hotends.
 
-**Already have a cnSphinx?** The plates, center housing and belt clips carry over. Print the duct for your hotend and add a 2510 heatsink fan.
+**Already have a cnSphinx Short?** The plates, center housing and belt clips carry over. Print the duct for your hotend and add a 2510 heatsink fan.
 
 > ⚠️ **Work in progress.** cnSphinx Long is under active development and has not been finalised. Geometry, hardware compatibility and fitment are all subject to change, and the files here may be revised or replaced without notice. Print, cut or machine at your own risk, and check back for updates before committing to a batch.
 
@@ -22,7 +22,7 @@ Monolith version shown with Tricorn, Sherpa Mini and Beacon RevH.
 
 ## 🧩 Design
 
-cnSphinx Long is built around the same **two CNC cut plates** as cnSphinx — a hotend plate and an extruder plate — paired with a **center housing** available in two forms:
+cnSphinx Long is built around the same **two CNC cut plates** as cnSphinx Short — a hotend plate and an extruder plate — paired with a **center housing** available in two forms:
 
 - **SLM** — SLM printed out of aluminum
 - **FDM** — printed, for anyone without SLM access
@@ -75,7 +75,7 @@ SLM center, Tricorn and Sherpa Mini on an MGN12H Z2 rail:
 - Cartographer
 - Sharto
 
-Using a Chube Compact or Tricorn Short? See [cnSphinx](../cnSphinx/README.md).
+Using a Chube Compact or Tricorn Short? See [cnSphinx Short](../cnSphinx/README.md).
 
 ---
 
@@ -102,8 +102,8 @@ You need both plates and **one** duct from `common/`. After that, pick the folde
 
 | File | Part |
 |---|---|
-| `hotend_plate.step` | Hotend plate — CNC cut (same as cnSphinx) |
-| `extruder_plate.step` | Extruder plate — CNC cut (same as cnSphinx) |
+| `hotend_plate.step` | Hotend plate — CNC cut (same as cnSphinx Short) |
+| `extruder_plate.step` | Extruder plate — CNC cut (same as cnSphinx Short) |
 | `tricornLongDuct.step` | CPAP duct, Tricorn — FDM printed |
 | `goliathChcxlDuct.step` | CPAP duct, Goliath and CHC XL — FDM printed |
 | `rapidoXDuct.step` | CPAP duct, RapidoX — FDM printed |
@@ -130,4 +130,4 @@ All files are STEP, exported from Onshape in millimetre-scale metric units.
 
 ---
 
-See the [main README](../README.md) for the wider Sphinx project, print settings and supported hardware.
+See the [main README](../README.md) to compare Sphinx versions.
