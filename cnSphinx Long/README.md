@@ -31,6 +31,12 @@ What's different is the duct. One CPAP inlet feeds **four outlets around the noz
 
 <img src="Images/cnSphinx_long_ducts.png" alt="The three cnSphinx Long CPAP ducts: RapidoX, Tricorn, and Goliath / CHC XL" width="700">
 
+### Why do the ducts look different?
+
+Sphinx tLW and cnSphinx Short carve their air channels out of a solid body. Long hotends hang more mass below the rail, so on cnSphinx Long every gram in the duct counts toward keeping the center of mass balanced. The extra material was stripped away, leaving only a thin wall around the airflow.
+
+The outside is new, but the inside isn't: **the air channels follow the same design philosophy as the other two versions**, shaped around the airflow first.
+
 ---
 
 ## 💨 Simulated Performance
