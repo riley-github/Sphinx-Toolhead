@@ -60,7 +60,7 @@ Tricorn duct with the bucket installed, WS9290 blower at full speed:
 | **Airflow** | 465 L/min |
 | **Air speed at the print** | 58 m/s average, 1 mm above the print and 3–10 mm from the nozzle |
 | **Jet speed** | 107 m/s rear, 48 m/s front |
-| **Air kept at the print** | About 72%; the rest escapes up past the hotend |
+
 
 The bucket shields the heater block, so the jets cool the print instead of the hotend.
 
