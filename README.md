@@ -45,7 +45,7 @@ There are three versions. Pick yours below.
 | Goliath | ✅ | — | ✅ |
 | CHC XL | ✅ | — | ✅ |
 | RapidoX | ✅ | — | ✅ |
-| Rapido UHF | ✅ | — | ✅ (Rapido 2 UHF) |
+| Rapido UHF | ✅ | — | ✅ |
 | Dragon Ace MZE | ✅ | — | — |
 | Dragon Ace Volcano | ✅ | — | — |
 | Chube Compact | — | ✅ | — |
