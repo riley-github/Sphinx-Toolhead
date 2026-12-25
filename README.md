@@ -31,7 +31,7 @@ There are three versions. Pick yours below.
 | **Structure** | Fully printed | 2 CNC plates + SLM or printed center | 2 CNC plates + SLM or printed center |
 | **Hotend length** | Long | Short | Long |
 | **Hotend cooling** | Heatsink fan | Conduction, no fan | 2510 fan |
-| **Part cooling** | CPAP, WS9290 or WS7040 | CPAP | CPAP, four outlets around the nozzle |
+| **Part cooling** | CPAP, WS9290 or WS7040 | WS7040 | CPAP, WS9290 or WS7040 |
 | **Status** | Current release | Work in progress | Work in progress |
 
 ---
