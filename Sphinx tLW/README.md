@@ -9,7 +9,7 @@ Looking for the CNC and SLM versions? See [cnSphinx Short](../cnSphinx/README.md
 ## 🧩 Notes
 
 - **Print Settings:** 8 walls, 8 top/bottom layers, 40% infill
-- Print at least 4 of the Apex clips in either the [Voron](Voron%20Versions) or [Monolith](Monolith%20Versions) folder
+
 
 
 ---
