@@ -49,16 +49,26 @@ The center of mass sits right on the X rail, centered side to side and top to bo
 
 ## 💨 Simulated Performance
 
-Tricorn duct, WS9290 blower at full speed:
+### Airflow
+
+<img src="Images/cnSphinx_long_cfd_streamlines.jpg" alt="CFD streamlines through the cnSphinx Long duct, coming out around the Tricorn nozzle" width="700">
+
+Tricorn duct with the bucket installed, WS9290 blower at full speed:
 
 | | |
 |---|---|
-| **Airflow** | 507 L/min |
-| **Jet speed** | 104 m/s rear, 78 m/s front |
-| **Air speed at the print** | 56 m/s average, 1 mm above the print and 3–10 mm from the nozzle |
-| **Duct efficiency** | About 87% of the inlet pressure reaches the outlets |
+| **Airflow** | 465 L/min |
+| **Air speed at the print** | 58 m/s average, 1 mm above the print and 3–10 mm from the nozzle |
+| **Jet speed** | 107 m/s rear, 48 m/s front |
+| **Air kept at the print** | About 72%; the rest escapes up past the hotend |
 
-<img src="Images/cnSphinx_long_airflow_cfd.png" alt="CFD air speed through the nozzle area and 1 mm above the print" width="700">
+The bucket shields the heater block, so the jets cool the print instead of the hotend.
+
+| Air speed 1 mm above the print | Section through a rear jet |
+|:-----------:|:----------:|
+| <img src="Images/cnSphinx_long_cfd_print.png" alt="CFD air speed 1 mm above the print, seen from above" width="380"> | <img src="Images/cnSphinx_long_cfd_section.png" alt="CFD air speed in a section through the nozzle, bucket and duct outlets" width="480"> |
+
+### Vibration
 
 SLM center, Tricorn and Sherpa Mini on an MGN12H Z2 rail:
 
@@ -67,7 +77,7 @@ SLM center, Tricorn and Sherpa Mini on an MGN12H Z2 rail:
 | **First toolhead mode** | 331 Hz |
 | **Nozzle movement at 50,000 mm/s²** | 7.9 µm in Y, 3.6 µm in X |
 
-*These are CFD and FEA results, not measurements. They were run on the previous revision of the Tricorn duct, without the Tricorn bucket; the outlets are unchanged since then. Airflow is shown at 480 L/min. The vibration numbers use estimated screw joint and rail stiffness, and cover the toolhead and rail block only, not the X beam, belts or frame, so expect lower frequencies from input shaping on a real printer. The duct's hose tube has its own modes near 187 and 204 Hz, with almost no nozzle movement.*
+*These are CFD and FEA results, not measurements. The airflow run uses the current Tricorn duct and a mirrored half model, averaged over time because the colliding jets never fully settle. The vibration run used the previous Tricorn duct without the bucket, with estimated screw joint and rail stiffness. It covers the toolhead and rail block only, not the X beam, belts or frame, so expect lower frequencies from input shaping on a real printer. The duct's hose tube has its own modes near 187 and 204 Hz, with almost no nozzle movement.*
 
 ---
 
